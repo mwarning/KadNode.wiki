@@ -1,8 +1,23 @@
 Welcome to the KadNode wiki!
 
 Traffic measurement:
-Node with 152 known nodes over 10 minutes: 146 packets (~17KB data)  
-The number of known nodes was constant over that time.
+A KadNode instance was boostrapped using "kadnode-ctl import bttracker.debian.org".
+After around 30 minutes the number of nodes has settled to 152 known nodes.
+Then the input/output packets and bytes were counted:
+
+Over 10 minutes:
+* Input: 65 packets consisting of 8989 bytes
+* Output: 81 packets consisting of 8415 bytes
+* All: 146 packets (~17KB data)
+
+Over 30 minutes:
+* Input: 194 packets consisting of 27247 bytes
+* Output: 250 packets consisting of 26090 bytes
+* All: 444 packets (~52KB data)
+
+The number of known nodes was constant over those times.
+
+Measurement method:
 
     port=6881
     
