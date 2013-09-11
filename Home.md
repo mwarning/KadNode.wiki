@@ -1,6 +1,6 @@
 Welcome to the KadNode wiki!
 
-Traffic measurement:
+### Traffic measurement:
 A KadNode instance was boostrapped using "kadnode-ctl import bttracker.debian.org".
 After around 30 minutes the number of nodes has settled to 152 known nodes.
 Then the input/output packets and bytes were counted:
@@ -17,7 +17,7 @@ Over 30 minutes:
 
 The number of known nodes was constant over those times.
 
-Measurement method:
+### Measurement method:
 
     port=6881
     
