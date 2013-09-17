@@ -1,5 +1,19 @@
 Welcome to the KadNode wiki!
 
+Here is a random collections of stuff about KadNode that will have to be split into different pages at some time.
+
+### Verification
+Verification is when you want to make sure someone is who he claims to be.
+In terms of networks this means that the IP address you have got belongs to
+the computer or person you expect it to belong.
+For DNS, this is a reasonable claim as every DNS entry is expected to belong to
+one entity.
+But in case of a DHT you can also use it in other scenarios like for BitTorrent.
+Those scenarios don't need verification, or rather they do it very differently.
+KadNode doesn't do verification because this depends on the use case scenario
+and is hard to do right. Verification is expected to be done outside of KadNode
+for this reason.
+
 ### Traffic measurement:
 A KadNode instance was boostrapped using "kadnode-ctl import bttracker.debian.org".
 After around 30 minutes the number of nodes has settled to 152 known nodes.
