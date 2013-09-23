@@ -32,7 +32,7 @@ Over 30 minutes:
 
 The number of known nodes was constant over those times.
 
-### Measurement method:
+#### Measurement method:
 
     port=6881
     
