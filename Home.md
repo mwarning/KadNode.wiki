@@ -76,3 +76,6 @@ you need to add just one line in /etc/config/dhcp. It is easier to do it on the 
 
     uci add_list dhcp.@dnsmasq[0].server='/p2p/::1#5353'
     uci commit
+
+###Logging
+When KadNode is started as daemon (in background), the logging output is written to /var/log/syslog.
