@@ -69,7 +69,7 @@ View counters:
     iptables -L TRAFFIC_ACCT_IN -n -v -x
     iptables -L TRAFFIC_ACCT_OUT -n -v -x
 
-### Forwarding DNS querys to KadNode on OpenWrt
+### Forwarding DNS queries to KadNode on OpenWrt
 The DNS forwarder on OpenWrt is dnsmasq.
 To instruct dnsmasq to use KadNode to resolve all DNS request for the .p2p domain
 you need to add just one line in /etc/config/dhcp. It is easier to do it on the command line:
