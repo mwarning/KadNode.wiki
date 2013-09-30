@@ -12,6 +12,23 @@ Here is a random collections of stuff about KadNode that will have to be split i
 * Why does KadNode does not do Verification?  
     KadNode tries to do one simple thing (id to IP addresses). Verification/Cryptography is not always needed (see BitTorrent), hard to get right and depends on the task. Do that outside of KadNode.
 
+###Features
+* IPv4/IPv6 support
+* Optional Local Interfaces:
+  * Command Line
+  * NSS (Name Service Switch)
+  * DNS server
+  * web interface
+* LAN Peer discovery (enabled when no nodes are known)
+  * LAN Multicast discovery every 5 minutes
+  * Ping of all nodes in a given peer file every 5 minutes
+* Import peer file on startup (also when all nodes has been disconnecting)
+* Export peer file on shutdown
+* UPnP/NAT-PMP support. When announcing an indentifier along with a port (>1),
+  UPnP/NAT-PMP will be used to tell the router to forward those external port to
+  the local machines port.
+
+
 ### Verification
 Verification is when you want to make sure someone is who he claims to be.
 In terms of networks this means that the IP address you have got belongs to
