@@ -2,6 +2,16 @@ Welcome to the KadNode wiki!
 
 Here is a random collections of stuff about KadNode that will have to be split into different pages at some time.
 
+##FAQ
+* What is KadNode?  
+    KadNode is running in the background and intercepts and answer domains request for the .p2p domain (also .kad and ..). foo.p2p typed in the browser or used on the console like "ssh foo.p2p" or "ping foo.p2p" will be passed and answered by KadNode and resolved using a decentralized system. But there are also other interfaces (command line, web interface).
+* How does KadNode intercept DNS reqests?  
+    Name Service Switch (NSS) support (see /etc/nsswitch.conf). KadNode also includes a basic DNS server that listens on local requests but you need to be configure your computer.
+* So, it's all about DNS?  
+    No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(domain-name)) to IP addresses. Everybody can announce identifiers. Use verification like https or cryptography.
+* Why does KadNode does not do Verification?  
+    KadNode tries to do one simple thing (id to IP addresses). Verification/Cryptography is not always needed (see BitTorrent), hard to get right and depends on the task. Do that outside of KadNode.
+
 ### Verification
 Verification is when you want to make sure someone is who he claims to be.
 In terms of networks this means that the IP address you have got belongs to
