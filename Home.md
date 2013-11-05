@@ -122,11 +122,12 @@ View counters:
 
 ### Forwarding DNS queries to KadNode on OpenWrt
 The DNS forwarder on OpenWrt is dnsmasq.
-To instruct dnsmasq to use KadNode to resolve all DNS request for the .p2p domain
+To instruct dnsmasq to use KadNode to resolve all DNS request for the .p2p domain using KadNode,
 you need to add just one line in /etc/config/dhcp. It is easier to do it on the command line:
 
     uci add_list dhcp.@dnsmasq[0].server='/p2p/::1#5353'
     uci commit
 
+KadNode will act as an upstream DNS-Server for the .p2p top level domain.
 ###Logging
 When KadNode is started as daemon (in background), the logging output is written to /var/log/syslog.
