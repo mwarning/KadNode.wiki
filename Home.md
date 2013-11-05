@@ -24,22 +24,46 @@ Here is a random collections of stuff about KadNode that will have to be split i
   * Ping of all nodes in a given peer file every 5 minutes
 * Import peer file on startup (also when all nodes has been disconnecting)
 * Export peer file on shutdown
+* Optional public/secret key authentication support
 * UPnP/NAT-PMP support. When announcing an indentifier along with a port (>1),
   UPnP/NAT-PMP will be used to tell the router to forward those external port to
   the local machines port.
 
 
-### Verification
-Verification is when you want to make sure someone is who he claims to be.
-In terms of networks this means that the IP address you have got belongs to
-the computer or person you expect it to belong.
-For DNS, this is a reasonable claim as every DNS entry is expected to belong to
-one entity.
-But in case of a DHT you can also use it in other scenarios like for BitTorrent.
-Those scenarios don't need verification, or rather they do it very differently.
-KadNode doesn't do verification because this depends on the use case scenario
-and is hard to do right. Verification is expected to be done outside of KadNode
-for this reason.
+### Authentication
+KadNode can authenticate nodes based on public/secret keys.
+The authentication code is based on libsodium.
+
+Let's image two computers A (10.0.0.1) and B (10.0.0.2).
+First, generate a public/secret key pair:
+
+    kadnode --auth-gen-keys
+    public key: 70feb02409ab6d21a1888f81ff12d9aa4520768ecea8bac00a9574247dd0b065
+    secret key: d5bcf6f4f64c8d1d51aa953f5365a47b4378bdc386d540cda05574f8d1f0530670feb02409ab6d21a1888f81ff12d9aa4520768ecea8bac00a9574247dd0b065
+
+Start KadNode on computer A and use the secret key as value to be announced:
+
+    kadnode --value-id d5bcf6f4f64c8d1d51aa953f5365a47b4378bdc386d540cda05574f8d1f0530670feb02409ab6d21a1888f81ff12d9aa4520768ecea8bac00a9574247dd0b065
+
+(Actually, the public key is recovered from the secret key, then hashed and this is then used in the announcement messages.)
+
+Now bootstrap KadNode into a network. For the very first start you need to add a bootstrap node.
+Either use kadnode-ctl or the console that KadNode offers when started in foreground.
+
+    kadnode-ctl import bttracker.debian.org
+
+On computer B the command are similar. Start KadNode and bootstrap it into the same network:
+
+    kadnode
+    kadnode-ctl import bttracker.debian.org
+
+After a few seconds you should be able to resolve the public key:
+
+    kadnode lookup 70feb02409ab6d21a1888f81ff12d9aa4520768ecea8bac00a9574247dd0b065
+    10.0.0.1:6881
+
+The lookup can also be done in the browser for `70feb02409ab6d21a1888f81ff12d9aa4520768ecea8bac00a9574247dd0b065.p2p` or in any place that accepts a domain name.
+You may need to resolve multiple times and it may take up to 10 seconds before a resolve succeeds the first time.
 
 ### Multicast Peer Discovery
 A KadNode instance that knows no other peer sends a multicast message every 5 minutes
