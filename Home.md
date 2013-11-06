@@ -29,6 +29,19 @@ Here is a random collections of stuff about KadNode that will have to be split i
   UPnP/NAT-PMP will be used to tell the router to forward those external port to
   the local machines port.
 
+### Build&Installation
+To build KadNode with all features, you first need to build and install libsodium:
+
+    wget https://github.com/jedisct1/libsodium/releases/download/0.4.5/libsodium-0.4.5.tar.gz
+    tar -xvzf libsodium-0.4.5.tar.gz
+    cd libsodium-0.4.5
+    ./configure && make %% sudo make install
+
+Now build and install KadNode:
+
+    git clone git@github.com:mwarning/KadNode.git
+    cd KadNode
+    make && sudo make install
 
 ### Authentication
 KadNode can authenticate nodes based on public/secret keys.
