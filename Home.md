@@ -58,7 +58,7 @@ Start KadNode on computer A and use the secret key as value to be announced:
 
     kadnode --value-id d5bcf6f4f64c8d1d51aa953f5365a47b4378bdc386d540cda05574f8d1f0530670feb02409ab6d21a1888f81ff12d9aa4520768ecea8bac00a9574247dd0b065
 
-### Details
+#### Details
 Kadnode recognizes a public and secret key by its length and being a hexadecimal string.
 When providing a private key as value id, a KadNode peer will extract the public key
 from the secret key and announce the sha1 hash of the hexadecimal public key string.
