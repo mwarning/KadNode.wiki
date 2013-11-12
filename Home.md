@@ -58,7 +58,14 @@ Start KadNode on computer A and use the secret key as value to be announced:
 
     kadnode --value-id d5bcf6f4f64c8d1d51aa953f5365a47b4378bdc386d540cda05574f8d1f0530670feb02409ab6d21a1888f81ff12d9aa4520768ecea8bac00a9574247dd0b065
 
-(Actually, the public key is recovered from the secret key, then hashed and this is then used in the announcement messages.)
+### Details
+Kadnode recognizes a public and secret key by its length and being a hexadecimal string.
+When providing a private key as value id, a KadNode peer will extract the public key
+from the secret key and announce the sha1 hash of the hexadecimal public key string.
+Other peers that try to resolve a public key (the sha1 hash of the public key), will send a random
+16 byte value (called a challenge) to the announcing peer. The challenge will be signed
+using the secret key and send back. If the signed challenges matches the send out challenge and
+public key, then the peer is verified.
 
 Now bootstrap KadNode into a network. For the very first start you need to add a bootstrap node.
 Either use kadnode-ctl or the console that KadNode offers when started in foreground.
