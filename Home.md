@@ -11,7 +11,7 @@ Here is a random collections of stuff about KadNode that will have to be split i
     No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(some-string)) to IP addresses. Everybody can announce identifiers. Use verification like HTTPS or other cryptography mechanisms.
 * Does KadNode offer authentication/verification?  
     Yes, KadNode has an extension (called 'auth') to create a public/secret key pair and to lookup nodes using the public key as you would use a domain name. The resolved IP addresses are those of nodes that have the corresponding secret key. Keep in mind that this approach is vulnerable to a man-in-the-middle attack.
-* How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?
+* How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?  
     Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'.
 
 ###Features
@@ -25,14 +25,14 @@ Here is a random collections of stuff about KadNode that will have to be split i
   * LAN Multicast discovery every 5 minutes
   * Ping of all nodes in a given peer file every 5 minutes
 * Import peer file on startup (also when all nodes has been disconnecting)
-* Export peer file on shutdown
+* Export peer file on shutdown / load peers from file on start
 * Optional public/secret key authentication support
 * UPnP/NAT-PMP support. When announcing an indentifier along with a port (>1),
   UPnP/NAT-PMP will be used to tell the router to forward those external port to
   the local machines port.
 
 ### Build&Installation
-To build KadNode with all features, you first need to build and install libsodium:
+To build KadNode with all features, you first need to build and install libsodium (if the auth feature will be enabled):
 
     wget https://github.com/jedisct1/libsodium/releases/download/0.4.5/libsodium-0.4.5.tar.gz
     tar -xvzf libsodium-0.4.5.tar.gz
@@ -44,6 +44,8 @@ Now build and install KadNode:
     git clone git@github.com:mwarning/KadNode.git
     cd KadNode
     make && sudo make install
+
+Before doing make, you can set the features variable to included the features you like to use.
 
 ### Authentication
 KadNode can authenticate nodes based on public/secret keys.
