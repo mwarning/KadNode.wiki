@@ -5,7 +5,7 @@ Here is a random collections of stuff about KadNode that will have to be split i
 ##FAQ
 * What is KadNode?  
     KadNode is running in the background and intercepts and answer domains request for the .p2p domain (also .kad and ..). foo.p2p typed in the browser or used on the console like "ssh foo.p2p" or "ping foo.p2p" will be passed and answered by KadNode and resolved using a decentralized system. But there are also other interfaces (command line, web interface).
-* How to start?
+* How to start?  
     See the [Howto Start](Start).
 * How does KadNode intercept DNS reqests?  
     Name Service Switch (NSS) support (see /etc/nsswitch.conf). KadNode also includes a basic DNS server that listens on local requests but you need to be configure your computer.
