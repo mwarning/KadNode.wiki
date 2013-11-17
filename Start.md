@@ -1,5 +1,5 @@
 With KadNode running in the background, you can enter a special domain name into your browser
-or any application that accepts a domain name address (like google.com) and reach your device.
+or any application that accepts a domain name address (like google.com) and reach another computer.
 
 First, you need to install KadNode on two computers. If you are using Ubuntu or Debian,
 then just grab the .deb package file an do `sudo dpkg -i kadnode.*.deb` to install it.
