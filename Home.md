@@ -3,18 +3,20 @@ Welcome to the KadNode wiki!
 Here is a random collections of stuff about KadNode that will have to be split into different pages at some time.
 
 ##FAQ
-* What is KadNode?  
+* **What is KadNode?**  
     KadNode is running in the background and intercepts and answer domains request for the .p2p domain (also .kad and ..). foo.p2p typed in the browser or used on the console like "ssh foo.p2p" or "ping foo.p2p" will be passed and answered by KadNode and resolved using a decentralized system. But there are also other interfaces (command line, web interface).
-* How to start?  
+* **How to start?**  
     See the [Howto Start](https://github.com/mwarning/KadNode/wiki/Start).
-* How does KadNode intercept DNS reqests?  
+* **How does KadNode intercept DNS reqests?**  
     Name Service Switch (NSS) support (see /etc/nsswitch.conf). KadNode also includes a basic DNS server that listens on local requests but you need to be configure your computer.
-* So, it's all about DNS?  
+* **So, it's all about DNS?**  
     No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(some-string)) to IP addresses. Everybody can announce identifiers. Use verification like HTTPS or other cryptography mechanisms.
-* Does KadNode offer authentication/verification?  
+* **Does KadNode offer authentication/verification?**  
     Yes, KadNode has an extension (called 'auth') to create a public/secret key pair and to lookup nodes using the public key as you would use a domain name. The resolved IP addresses are those of nodes that have the corresponding secret key. Keep in mind that this approach is vulnerable to a man-in-the-middle attack.
-* How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?  
+* **How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?**  
     Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'.
+* **What is "fatal error: sodium.h: No such file or directory"?**  
+    When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. There is a Debian package for libsodium on the [release page](https://github.com/mwarning/KadNode/releases). Otherwise, see Build&Installation below.
 
 ###Features
 * IPv4/IPv6 support
