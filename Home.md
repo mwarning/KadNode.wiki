@@ -6,7 +6,8 @@ Here is a random collections of stuff about KadNode that will have to be split i
 * **What is KadNode?**  
     KadNode is a tool for DynDNS using a P2P swarm. KadNode runs in the background and intercepts and
     answers domains request for the .p2p domain. It offers a command line interface and configuration
-    file to manage it's behavior. It works on *nix systems (Ubuntu etc.) but also OpenWrt Routers.
+    file to manage it's behavior. It works on *nix Systems (Debian etc.) and has a very low resource
+    consumption.
 * **How to start?**  
     See the [Howto Start](https://github.com/mwarning/KadNode/wiki/Start).
 * **How does KadNode intercept DNS reqests?**  
