@@ -4,7 +4,9 @@ Here is a random collections of stuff about KadNode that will have to be split i
 
 ##FAQ
 * **What is KadNode?**  
-    KadNode is running in the background and intercepts and answer domains request for the .p2p domain (also .kad and ..). foo.p2p typed in the browser or used on the console like "ssh foo.p2p" or "ping foo.p2p" will be passed and answered by KadNode and resolved using a decentralized system. But there are also other interfaces (command line, web interface).
+    KadNode is a tool for DynDNS using a P2P swarm. KadNode runs in the background and intercepts and
+    answers domains request for the .p2p domain. It offers a command line interface and configuration
+    file to manage it's behavior. It works on *nix systems (Ubuntu etc.) but also OpenWrt Routers.
 * **How to start?**  
     See the [Howto Start](https://github.com/mwarning/KadNode/wiki/Start).
 * **How does KadNode intercept DNS reqests?**  
