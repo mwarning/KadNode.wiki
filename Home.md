@@ -14,6 +14,8 @@ Here is a random collections of stuff about KadNode that will have to be split i
     Name Service Switch (NSS) support (see /etc/nsswitch.conf). KadNode also includes a basic DNS server that listens on local requests but you need to be configure your computer.
 * **So, it's all about DNS?**  
     No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(some-string)) to IP addresses. Everybody can announce identifiers. Use verification like HTTPS or other cryptography mechanisms.
+* **Does KadNode work on windows?**
+    No. To port KadNode, the main issues would be to intercept DNS requests on Windows.  
 * **How much traffic does KadNode generate?**  
     See this small [Benchmark](https://github.com/mwarning/KadNode/wiki/traffic-consumption).
 * **Does KadNode offer authentication/verification?**  
