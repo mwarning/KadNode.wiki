@@ -10,3 +10,5 @@ For this we send a random string to that nodes IP address and DHT port.
 We expect the node to send back the string encrypted (crypto_sign) with it's own secret key.
 If we can decrypt (crypto_sign_open) the message and get our random key, then we have verified that
 the other node has the secret key.
+
+We send the string a few times before giving up.
