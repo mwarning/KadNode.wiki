@@ -27,23 +27,6 @@ Here is a random collections of stuff about KadNode that will have to be split i
 * **What is "fatal error: sodium.h: No such file or directory"?**  
     When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. There is a Debian package for libsodium on the [release page](https://github.com/mwarning/KadNode/releases). Otherwise, see Build&Installation below.
 
-###Features
-* IPv4/IPv6 support
-* Optional Local Interfaces:
-  * Command Line
-  * NSS (Name Service Switch)
-  * DNS server
-  * web interface
-* LAN Peer discovery (enabled when no nodes are known)
-  * LAN Multicast discovery every 5 minutes
-  * Ping of all nodes in a given peer file every 5 minutes
-* Import peer file on startup (also when all nodes has been disconnecting)
-* Export peer file on shutdown / load peers from file on start
-* Optional public/secret key authentication support
-* UPnP/NAT-PMP support. When announcing an indentifier along with a port (>1),
-  UPnP/NAT-PMP will be used to tell the router to forward those external port to
-  the local machines port.
-
 ### Build&Installation
 To build KadNode with all features, you first need to build and install libsodium (if the auth feature will be enabled):
 
