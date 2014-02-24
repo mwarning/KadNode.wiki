@@ -21,7 +21,7 @@ Here is a random collections of stuff about KadNode that will have to be split i
 * **Does KadNode offer authentication/verification?**  
     Yes, KadNode has an extension (called 'auth') to create a public/secret key pair and to lookup nodes using the public key as you would use a domain name. The resolved IP addresses are those of nodes that have the corresponding secret key. Keep in mind that this approach is vulnerable to a man-in-the-middle attack.
 * **How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?**  
-    Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'.
+    Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'. You can check the binary using `kadnode -v`.
 * **How does the authentication work? Is it secure?**  
     See the page for [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
 * **What is "fatal error: sodium.h: No such file or directory"?**  
