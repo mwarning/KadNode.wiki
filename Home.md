@@ -12,6 +12,8 @@ Here is a random collections of stuff about KadNode that will have to be split i
     See the [Howto Start](https://github.com/mwarning/KadNode/wiki/Start).
 * **How does KadNode intercept DNS reqests?**  
     Name Service Switch (NSS) support (see /etc/nsswitch.conf). KadNode also includes a basic DNS server that listens on local requests but you need to be configure your computer.
+* **How long does it take to resolve an address?**  
+    An estimate would be 8 seconds. Unless the address has been been cached.
 * **So, it's all about DNS?**  
     No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(some-string)) to IP addresses. Everybody can announce identifiers. Use verification like HTTPS or other cryptography mechanisms.
 * **Does KadNode work on Windows?**  
@@ -26,6 +28,8 @@ Here is a random collections of stuff about KadNode that will have to be split i
     See the page for [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
 * **What is "fatal error: sodium.h: No such file or directory"?**  
     When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. There is a Debian package for libsodium on the [release page](https://github.com/mwarning/KadNode/releases). Otherwise, see Build&Installation below.
+* **Why do not use the nodes ID to find a node? They do not need to be announced in comparison to value IDs ?**  
+    Value IDs might not be free to choose in the future. You can also have only one.
 
 ### Build&Installation
 To build KadNode with all features, you first need to build and install libsodium (if the auth feature will be enabled):
