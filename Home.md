@@ -47,6 +47,11 @@ Now build and install KadNode:
 
 Before doing make, you can set the features variable to included the features you like to use.
 
+### TO DO List
+* "Ed25519_ " prefix for all keys - enables
+* randomize order of results to help load balancing of destinations
+* only send an auth package per lookup request and destination to avoid packet multiplier attacks
+
 ### Multicast Peer Discovery
 A KadNode instance that knows no other peer sends a multicast message every 5 minutes
 to discovery new nodes. The message format is based on, but not compatible with, BitTorrents
