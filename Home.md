@@ -30,6 +30,8 @@ Here is a random collections of stuff about KadNode that will have to be split i
     When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. There is a Debian package for libsodium on the [release page](https://github.com/mwarning/KadNode/releases). Otherwise, see Build&Installation below.
 * **Why do not use the nodes ID to find a node? They do not need to be announced in comparison to value IDs ?**  
     Value IDs might not be free to choose in the future. You can also have only one.
+* **Where does the name *KadNode* come from?**  
+    It is short form Kademlia Node; Kademlia is the name of the DHT design used for BitTorrent.
 
 ### Build&Installation
 To build KadNode with all features, you first need to build and install libsodium (if the auth feature will be enabled):
