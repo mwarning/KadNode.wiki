@@ -51,6 +51,7 @@ Before doing make, you can set the features variable to included the features yo
 * "Ed25519_ " prefix for all keys for future compatibility and interoperability
 * randomize order of results to help load balancing of destinations
 * only send an auth package per lookup request and destination to avoid packet multiplier attacks
+* clean shutdown - freeing all data structures
 
 ### Multicast Peer Discovery
 A KadNode instance that knows no other peer sends a multicast message every 5 minutes
