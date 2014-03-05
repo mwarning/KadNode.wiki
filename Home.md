@@ -39,7 +39,7 @@ To build KadNode with all features, you first need to build and install libsodiu
     wget https://github.com/jedisct1/libsodium/releases/download/0.4.5/libsodium-0.4.5.tar.gz
     tar -xvzf libsodium-0.4.5.tar.gz
     cd libsodium-0.4.5
-    ./configure && make %% sudo make install
+    ./configure && make && sudo make install
 
 Now build and install KadNode:
 
