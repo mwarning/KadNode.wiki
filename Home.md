@@ -58,7 +58,7 @@ Before doing make, you can set the features variable to included the features yo
 * do not return localhost address from kad_lookup_value for requests that originate from to outside
  * may happen when local dnsmasq hands out results
 
-### Multicast Peer Discovery
+### Local Peer Discovery
 A KadNode instance that knows no other peer sends a multicast message every 5 minutes
 to discovery new nodes. The message format is based on, but not compatible with, BitTorrents
 Local Peer Discovery or a HTTP request. A message send by KadNode to a multicast address looks like this:
