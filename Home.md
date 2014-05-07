@@ -61,6 +61,7 @@ Before doing make, you can set the features variable to included the features yo
 * clean shutdown - freeing all data structures
 * do not return localhost address from kad_lookup_value for requests that originate from to outside
  * may happen when local dnsmasq hands out results
+* Reload configuration file at runtime by signal
 * evaluate using telehash.org
 
 ### Local Peer Discovery
