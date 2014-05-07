@@ -55,6 +55,7 @@ Before doing make, you can set the features variable to included the features yo
     * the values is cut if it is to long
     * filled with zeros if too short
     * ignored/error when not a hex string
+  * Use http://tools.ietf.org/html/rfc6920 ?
 * randomize order of results to help load balancing of destinations
 * only send an auth package per lookup request and destination to avoid packet multiplier attacks
 * ~~static linking of libsodium (already done for OpenWrt packages)~~
