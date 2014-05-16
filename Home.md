@@ -50,19 +50,16 @@ Now build and install KadNode:
 Before doing make, you can set the features variable to included the features you like to use.
 
 ### TO DO List
-* "ed25519_ " prefix for all keys for future compatibility and interoperability
-  * use "hex_" to use the hex directly
-    * the values is cut if it is to long
-    * filled with zeros if too short
-    * ignored/error when not a hex string
+* use "ed25519_ ", "hex_" etc. prefix for all identifiers that will not put into sha1
+  * for future compatibility and interoperability
   * Use http://tools.ietf.org/html/rfc6920 ?
+* Proper cryptography (etc. signing, prevention of man-in-the-middle attacks)
 * randomize order of results to help load balancing of destinations
 * only send an auth package per lookup request and destination to avoid packet multiplier attacks
 * ~~static linking of libsodium (already done for OpenWrt packages)~~
 * clean shutdown - freeing all data structures
 * do not return localhost address from kad_lookup_value for requests that originate from to outside
  * may happen when local dnsmasq hands out results
-* Reload configuration file at runtime by signal
 * evaluate using telehash.org
 
 ### Local Peer Discovery
