@@ -30,6 +30,8 @@ Here is a random collections of stuff about KadNode that will have to be split i
     When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. There is a Debian package for libsodium on the [release page](https://github.com/mwarning/KadNode/releases). Otherwise, see Build&Installation below.
 * **Why do not use the nodes ID to find a node? They do not need to be announced in comparison to value IDs ?**  
     Value IDs might not be free to choose in the future as some BitTorrent security features propose. You can also have only one.
+* **When are peers exported?**  
+    When a peer file is given (--peerfile), good peers are written to it every 24 hours and on proper shutdown.
 * **Where does the name *KadNode* come from?**  
     It is short form Kademlia Node; Kademlia is the name of the DHT design used for BitTorrent.
 
@@ -73,7 +75,7 @@ Local Peer Discovery or a HTTP request. A message send by KadNode to a multicast
     Version: 0.4\r\n
     \r\n
     \r\n
-(\r\n is the common a carriage return/newline line end used in HTTP headers)
+(\r\n is the common a carriage return/newline line end as used in HTTP headers)
 
 ### Forwarding DNS queries to KadNode on OpenWrt
 The DNS forwarder on OpenWrt is dnsmasq.
