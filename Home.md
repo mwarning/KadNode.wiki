@@ -1,7 +1,5 @@
 Welcome to the KadNode wiki!
 
-Here is a random collections of stuff about KadNode that will have to be split into different pages at some time.
-
 ##FAQ
 * **What is KadNode?**  
     KadNode is a tool for DynDNS using a P2P swarm. KadNode runs in the background and intercepts and
