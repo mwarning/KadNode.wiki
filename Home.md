@@ -21,11 +21,14 @@ Here is a random collections of stuff about KadNode that will have to be split i
 * **How much traffic does KadNode generate?**  
     See this small [Benchmark](https://github.com/mwarning/KadNode/wiki/traffic-consumption).
 * **Does KadNode offer authentication/verification?**  
-    Yes, KadNode has an extension (called 'auth') to create a public/secret key pair and to lookup nodes using the public key as you would use a domain name. The resolved IP addresses are those of nodes that have the corresponding secret key. Keep in mind that this approach is vulnerable to a man-in-the-middle attack.
+    Yes, KadNode has an extension (called 'auth') to create a public/secret key pair and to lookup nodes
+using the public key as you would use a domain name. The resolved IP addresses are those of nodes that have the corresponding secret key. Keep in mind that this approach is vulnerable to a man-in-the-middle attack.
 * **How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?**  
     Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'. You can check the binary using `kadnode -v`.
 * **How does the authentication work? Is it secure?**  
     Sort of. Please consult the [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
+* **Lookup is slow? What is going on?**  
+    KadNode may need a few seconds to resolve an identifier. If it takes considerably longer than 10 seconds, then your node might no properly bootstrapped. Let me now if you have reason to assume otherwise.
 * **What is "fatal error: sodium.h: No such file or directory"?**  
     When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. There is a Debian package for libsodium on the [release page](https://github.com/mwarning/KadNode/releases). Otherwise, see Build&Installation below.
 * **Why do not use the nodes ID to find a node? They do not need to be announced in comparison to value IDs ?**  
@@ -52,6 +55,8 @@ Now build and install KadNode:
 Before doing make, you can set the features variable to included the features you like to use.
 
 ### TO DO List
+* increase lookup speed
+  * http://people.kth.se/~rauljc/p2p11/jimenez2011subsecond.pdf
 * use "ed25519_ ", "hex_" etc. prefix for all identifiers that will not put into sha1
   * for future compatibility and interoperability
   * Use http://tools.ietf.org/html/rfc6920 ?
