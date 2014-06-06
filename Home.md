@@ -9,7 +9,7 @@ Welcome to the KadNode wiki!
 * **How to start?**  
     See the [Howto Start](https://github.com/mwarning/KadNode/wiki/Start).
 * **How does KadNode intercept DNS reqests?**  
-    Name Service Switch (NSS) support (see /etc/nsswitch.conf). KadNode also includes a basic DNS server that listens on local requests but you need to be configure your computer.
+    Name Service Switch (NSS) support (see /etc/nsswitch.conf). KadNode also includes a basic DNS server that listens on local requests (A, AAAA, SRV) but you need to be configure your computer to forward request to KadNode.
 * **How long does it take to resolve an address?**  
     An estimate would be 8 seconds. Unless the address has been been cached.
 * **So, it's all about DNS?**  
