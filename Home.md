@@ -26,7 +26,7 @@ using the public key as you would use a domain name. The resolved IP addresses a
 * **How does the authentication work? Is it secure?**  
     Sort of. Please consult the [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
 * **Lookup is slow? What is going on?**  
-    KadNode may need a few seconds to resolve an identifier. If it takes considerably longer than 10 seconds, then your node might no properly bootstrapped. Let me now if you have reason to assume otherwise.
+    KadNode may need a few seconds to resolve an identifier. If it takes considerably longer than 10 seconds, then your node might no properly bootstrapped. Let me now if you have reason to assume otherwise. There has been added a [branch](/mwarning/KadNode/commits/big_buckets) for speed enhancements.
 * **What is "fatal error: sodium.h: No such file or directory"?**  
     When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. There is a Debian package for libsodium on the [release page](https://github.com/mwarning/KadNode/releases). Otherwise, see Build&Installation below.
 * **Why do not use the nodes ID to find a node? They do not need to be announced in comparison to value IDs ?**  
