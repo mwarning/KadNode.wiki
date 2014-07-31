@@ -39,9 +39,9 @@ using the public key as you would use a domain name. The resolved IP addresses a
 ### Build&Installation
 To build KadNode with all features, you first need to build and install libsodium (if the auth feature will be enabled):
 
-    wget https://github.com/jedisct1/libsodium/releases/download/0.5.0/libsodium-0.5.0.tar.gz
-    tar -xvzf libsodium-0.5.0.tar.gz
-    cd libsodium-0.5.0
+    wget https://github.com/jedisct1/libsodium/releases/download/0.6.1/libsodium-0.6.1.tar.gz
+    tar -xvzf libsodium-0.6.1.tar.gz
+    cd libsodium-0.6.1
     ./configure && make && sudo make install
 
 Now build and install KadNode:
