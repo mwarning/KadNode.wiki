@@ -24,7 +24,7 @@ using the public key as you would use a domain name. The resolved IP addresses a
 * **How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?**  
     Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'. You can check the binary using `kadnode -v`.
 * **Local Peer Discover (LPD) does not work on bridged devices..**  
-    Try to disable multicast snooping, this is needed for OpenWrt: echo 0 > /sys/devices/virtual/net/br-lan/bridge/multicast_snooping
+    Try to disable the multicast_snooping or multicast_querier option, this is needed for OpenWrt: echo 0 > /sys/devices/virtual/net/br-lan/bridge/multicast_snooping
 * **How does the authentication work? Is it secure?**  
     Sort of. Please consult the [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
 * **Lookup is slow? What is going on?**  
