@@ -19,6 +19,8 @@ Welcome to the KadNode wiki!
 * **Does KadNode offer authentication/verification?**  
     Yes, KadNode has an extension (called 'auth') to create a public/secret key pair and to lookup nodes
 using the public key as you would use a domain name. The resolved IP addresses are those of nodes that have the corresponding secret key. Keep in mind that this approach is not very secure!
+* **How are public keys distributed?**  
+    This is not in scope of KadNode. So it is your task to enter the keys into the configuration files. KadNode does not solve this task.
 * **Is the authentication/verification secure?**  
     No. The current mechanism is vulnerable to man-in-the-middle attacks!
 * **How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?**  
