@@ -25,8 +25,8 @@ using the public key as you would use a domain name. The resolved IP addresses a
     Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'. You can check the binary using `kadnode -v`.
 * **Local Peer Discover (LPD) does not work on bridged devices..**  
     Try to disable the multicast_snooping or multicast_querier option, this is needed for OpenWrt: echo 0 > /sys/devices/virtual/net/br-lan/bridge/multicast_snooping
-* **How does the authentication work? Is it secure?**  
-    Sort of. Please consult the [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
+* **How does the authentication work?**  
+    Please consult the [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
 * **Lookup is slow? What is going on?**  
     KadNode may need a few seconds to resolve an identifier. If it takes considerably longer than 10 seconds, then your node might no properly bootstrapped. Let me now if you have reason to assume otherwise. There has been added a [branch](/mwarning/KadNode/commits/big_buckets) for speed enhancements.
 * **What is "fatal error: sodium.h: No such file or directory"?**  
