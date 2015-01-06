@@ -84,6 +84,12 @@ Local Peer Discovery or a HTTP request. A message send by KadNode to a multicast
     \r\n
 (\r\n is the common a carriage return/newline line end as used in HTTP headers)
 
+BitTorrents LPD format expects the torrent id (sha1 hash) in the LPD packet.
+Since we cannot know what the other node in the network is downloading, we cannot peer with them.
+We could record their LPD packets beforehand and use that torrent id, that might work.
+But then we must send a paket for every id - not a big issue. But let's see if the devs think
+that this is alright..
+
 ### Forwarding DNS queries to KadNode on OpenWrt
 The DNS forwarder on OpenWrt is dnsmasq.
 To instruct dnsmasq to use KadNode to resolve all DNS request for the .p2p domain using KadNode,
