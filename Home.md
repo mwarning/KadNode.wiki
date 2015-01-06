@@ -73,21 +73,7 @@ Before doing make, you can set the features variable to included the features yo
 
 ### Local Peer Discovery
 A KadNode instance that knows no other peer sends a multicast message every 5 minutes
-to discovery new nodes. The message format is based on, but not compatible with, BitTorrents
-Local Peer Discovery or a HTTP request. A message send by KadNode to a multicast address looks like this:
-
-    DHT-SEARCH * HTTP/1.0\r\n
-    Port: %u\r\n
-    Server: KadNode\r\n
-    Version: 0.4\r\n
-    \r\n
-    \r\n
-(\r\n is the common a carriage return/newline line end as used in HTTP headers)
-
-BitTorrents LPD format expects the torrent id (sha1 hash) in the LPD packet.
-Since we cannot know what the other node in the network is downloading, we cannot peer with them.
-We could record their LPD packets beforehand and use that torrent id, that might work.
-As far as I have been told, this is ok to do, so this is a todo. (informal BitTorrent [LPD description](http://forum.utorrent.com/topic/54306-local-peer-discovery-documentation/#entry318994))
+to discovery new nodes. The message format is now compatible with the implementatons used in Taransmission and libtorrent. An informal [LPD description](http://forum.utorrent.com/topic/54306-local-peer-discovery-documentation/#entry318994) can be found on the Internet. KadNode pretends to download the Torrent that the other client is downloading in order to be accepted as peer.
 
 ### Forwarding DNS queries to KadNode on OpenWrt
 The DNS forwarder on OpenWrt is dnsmasq.
