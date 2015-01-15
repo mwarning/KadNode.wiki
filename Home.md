@@ -2,10 +2,9 @@ Welcome to the KadNode wiki!
 
 ##FAQ
 * **What is KadNode?**  
-    KadNode is a tool for DynDNS using a P2P swarm. KadNode runs in the background and intercepts and
-    answers domains request for the .p2p domain. It offers a command line interface and configuration
-    file to manage it's behavior. It works on *nix Systems (Debian etc.) and has a very low resource
-    consumption.
+    KadNode is a tool that resolves names to IP addresses using the BitTorrent P2P network. KadNode runs in
+    the background and intercepts and answers domains request for the .p2p domain. It has a very low resource
+    consumption. The main task is to just return IP addresses for identifiers, not necessarly traditional DNS.
 * **How to start?**  
     See the [Howto Start](https://github.com/mwarning/KadNode/wiki/Start).
 * **How does KadNode intercept DNS reqests?**  
@@ -20,7 +19,7 @@ Welcome to the KadNode wiki!
     Yes, KadNode has an extension (called 'auth') to create a public/secret key pair and to lookup nodes
 using the public key as you would use a domain name. The resolved IP addresses are those of nodes that have the corresponding secret key. Keep in mind that this approach is not very secure!
 * **How are public keys distributed?**  
-    This is not in scope of KadNode. So it is your task to enter the keys into the configuration files. KadNode does not solve this task.
+    This is not in the scope of KadNode. So it is your task to enter the keys into the configuration files. KadNode does not intend to solve the task of key distribution.
 * **Is the authentication/verification secure?**  
     No. The current mechanism is vulnerable to man-in-the-middle attacks!
 * **How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?**  
