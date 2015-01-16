@@ -2,9 +2,11 @@ Welcome to the KadNode wiki!
 
 ##FAQ
 * **What is KadNode?**  
-    KadNode is a tool that resolves names to IP addresses using the BitTorrent P2P network. KadNode runs in
-    the background and intercepts and answers domains request for the .p2p domain. It has a very low resource
-    consumption. The main task is to just return IP addresses for identifiers, not necessarly traditional DNS.
+    In short, KadNode is the Transmissions DHT with interfaces and packaging.
+    Slightly longer; KadNode is a tool that resolves names to IP addresses using the BitTorrent P2P network.
+    KadNode runs in background and intercepts and answers name request for the .p2p domain.
+    It has a very low resource consumption. The main task is to just return IP addresses for identifiers,
+    not necessarly traditional DNS.
 * **How to start?**  
     See the [Howto Start](https://github.com/mwarning/KadNode/wiki/Start).
 * **How does KadNode intercept DNS reqests?**  
