@@ -62,6 +62,7 @@ Before doing make, you can set the features variable to included the features yo
 ### TO DO List
 * increase lookup speed
   * http://people.kth.se/~rauljc/p2p11/jimenez2011subsecond.pdf
+* fix browsers to try multiple IP addresses until http/https succeeds xD
 * use "ed25519_ ", "hex_" etc. prefix for all identifiers that will not put into sha1
   * for future compatibility and interoperability
   * Use http://tools.ietf.org/html/rfc6920 ?
