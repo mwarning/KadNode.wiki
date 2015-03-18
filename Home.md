@@ -91,5 +91,8 @@ you need to add just one line in /etc/config/dhcp. It is easier to do it on the 
     uci commit
 
 KadNode will act as an upstream DNS-Server for the .p2p top level domain.
+If it does not work it may mean that KadNode tries to connect to the IPv4 localhost address.
+Change ::1 by 127.0.0.1 in this case.
+
 ###Logging
 When KadNode is started as daemon (in background), the logging output is written to /var/log/syslog.
