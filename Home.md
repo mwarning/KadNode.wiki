@@ -77,6 +77,7 @@ Before doing make, you can set the features variable to included the features yo
 * do not return localhost address from kad_lookup_value for requests that originate from to outside
  * may happen when local dnsmasq hands out results
 * evaluate using telehash.org
+* evaluate https://grepular.com/Publishing_PGP_Keys_in_the_DNS
 
 ### Local Peer Discovery
 A KadNode instance that knows no other peer sends a multicast message every 5 minutes
