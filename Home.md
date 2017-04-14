@@ -1,6 +1,6 @@
 Welcome to the KadNode wiki!
 
-##FAQ
+## FAQ
 * **What is KadNode?**  
     In short, KadNode is the Transmissions DHT with interfaces and packaging.  
     Slightly longer; KadNode is a tool that resolves names to IP addresses using the BitTorrent P2P network.
