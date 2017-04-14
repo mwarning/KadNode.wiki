@@ -65,18 +65,12 @@ Before doing make, you can set the features variable to included the features yo
 ### TODO/Idea List
 * increase lookup speed
   * http://people.kth.se/~rauljc/p2p11/jimenez2011subsecond.pdf
-* fix browsers to try multiple IP addresses until http/https succeeds xD
-* use "ed25519_ ", "hex_" etc. prefix for all identifiers that will not put into sha1
-  * for future compatibility and interoperability
-  * Use http://tools.ietf.org/html/rfc6920 ?
-* Proper cryptography (etc. signing, prevention of man-in-the-middle attacks)
-* randomize order of results to help load balancing of destinations
-* only send an auth package per lookup request and destination to avoid packet multiplier attacks
+* use TLS for authentication and leverage the browser keychain
+  * also remove clients that provide wrong entries to mitigate proxy attacks
+* randomize order of results to help load balancing if multiple destinations are found
 * ~~static linking of libsodium (already done for OpenWrt packages)~~
-* clean shutdown - freeing all data structures
 * do not return localhost address from kad_lookup_value for requests that originate from to outside
  * may happen when local dnsmasq hands out results
-* evaluate using telehash.org
 * evaluate https://grepular.com/Publishing_PGP_Keys_in_the_DNS
 * find a different, smaller and faster DHT.
 
