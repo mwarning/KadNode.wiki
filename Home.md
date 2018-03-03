@@ -31,8 +31,6 @@ using the public key as you would use a domain name. The resolved IP addresses a
     Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'. You can check the binary using `kadnode -v`.
 * **Local Peer Discover (LPD) does not work on bridged devices..**  
     Try to disable the multicast_snooping or multicast_querier option, this is needed for OpenWrt: echo 0 > /sys/devices/virtual/net/br-lan/bridge/multicast_snooping
-* **How does the authentication work?**  
-    Please consult the [Authentication Details](https://github.com/mwarning/KadNode/wiki/Cryptography-Details).
 * **What about Namecoin and others?**  
     Namecoin tries to imitate traditional DNS where a domain is globally unique. KadNode merely maps identifiers to IP addresses without more thought. The authentication extension for KadNode is more of an experiment for a more specific application.
 * **Lookup is slow? What is going on?**  
