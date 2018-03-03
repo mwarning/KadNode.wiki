@@ -27,16 +27,12 @@ using the public key as you would use a domain name. The resolved IP addresses a
     This is not in the scope of KadNode. So it is your task to enter the keys into the configuration files. KadNode does not intend to solve the task of key distribution.
 * **Is the authentication/verification secure?**  
     No. The current mechanism is vulnerable to man-in-the-middle attacks!
-* **How to compile KadNode without UPNP, NAT-PMP or authentication (libsodium) support?**  
-    Edit the FEATURES variable in Makefile and remove 'upnp', 'natpmp' or 'auth'. You can check the binary using `kadnode -v`.
 * **Local Peer Discover (LPD) does not work on bridged devices..**  
     Try to disable the multicast_snooping or multicast_querier option, this is needed for OpenWrt: echo 0 > /sys/devices/virtual/net/br-lan/bridge/multicast_snooping
 * **What about Namecoin and others?**  
     Namecoin tries to imitate traditional DNS where a domain is globally unique. KadNode merely maps identifiers to IP addresses without more thought. The authentication extension for KadNode is more of an experiment for a more specific application.
 * **Lookup is slow? What is going on?**  
     KadNode may need a few seconds to resolve an identifier. If it takes considerably longer than 10 seconds, then your node might no properly bootstrapped. Let me now if you have reason to assume otherwise. There has been added a [branch](/mwarning/KadNode/commits/big_buckets) for speed enhancements.
-* **What is "fatal error: sodium.h: No such file or directory"?**  
-    When you try to compile KadNode, then you need to have [libsodium](https://github.com/jedisct1/libsodium) installed. Otherwise, see Build&Installation below.
 * **Why do not use the nodes ID to find a node? They do not need to be announced in comparison to value IDs ?**  
     Value IDs might not be free to choose in the future as some BitTorrent security features propose. You can also have only one.
 * **When are peers exported?**  
@@ -44,36 +40,12 @@ using the public key as you would use a domain name. The resolved IP addresses a
 * **Where does the name *KadNode* come from?**  
     It is short form Kademlia Node; Kademlia is the name of the DHT design used for BitTorrent.
 
-### Build&Installation
-To build KadNode with all features, you first need to build and install libsodium (if the auth feature will be enabled):
-
-    wget https://github.com/jedisct1/libsodium/releases/download/1.0.1/libsodium-1.0.1.tar.gz
-    tar -xvzf libsodium-1.0.1.tar.gz
-    cd libsodium-1.0.1
-    ./configure
-    make
-    make install
-
-Now build and install KadNode:
-
-    git clone git@github.com:mwarning/KadNode.git
-    cd KadNode
-    make
-    sudo make install
-
-Before doing make, you can set the features variable to included the features you like to use.
-
 ### TODO/Idea List
 * increase lookup speed
   * http://people.kth.se/~rauljc/p2p11/jimenez2011subsecond.pdf
-* use TLS for authentication and leverage the browser keychain
-  * also remove clients that provide wrong entries to mitigate proxy attacks
-* randomize order of results to help load balancing if multiple destinations are found
-* ~~static linking of libsodium (already done for OpenWrt packages)~~
 * do not return localhost address from kad_lookup_value for requests that originate from to outside
  * may happen when local dnsmasq hands out results
 * evaluate https://grepular.com/Publishing_PGP_Keys_in_the_DNS
-* find a different, smaller and faster DHT.
 
 ### Local Peer Discovery
 A KadNode instance that knows no other peer sends a multicast message every 5 minutes
