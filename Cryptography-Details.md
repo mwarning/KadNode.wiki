@@ -1,4 +1,5 @@
-Draft
+This package is outdated.
+libsodium is not used anymore.
 
 The cryptographic library used in KadNode is [libsodium](https://github.com/jedisct1/libsodium) (a NaCl fork). The used crypto_sign* operations are an implementation of [Ed25519](http://ed25519.cr.yp.to).
 
