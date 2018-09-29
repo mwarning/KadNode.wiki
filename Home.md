@@ -13,6 +13,7 @@ Welcome to the KadNode wiki!
     On some systems the Name Service Switch (NSS) support (see /etc/nsswitch.conf) is used. For other systems KadNode includes a basic DNS server that listens on the local host (Supported are A, AAAA and SRV requests - to transmit the port). But this is tricky, because the might interfere with existing local DNS settings.
 * **How long does it take to resolve an address?**  
     An estimate would be 8 seconds. Unless the address has been been cached.
+    If you use only private peers and not the whole BitTorrent network of many thousands of nodes, then the lookup time can be expected to be half a second or less.
 * **So, it's all about DNS?**  
     No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(some-string)) to IP addresses. Everybody can announce identifiers. Use verification like HTTPS or other cryptography mechanisms.
 * **Can KadNode be used as a DNS server?**  
