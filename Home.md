@@ -14,6 +14,8 @@ Welcome to the KadNode wiki!
 * **How long does it take to resolve an address?**  
     An estimate would be 8 seconds. Unless the address has been been cached.
     If you use only private peers and not the whole BitTorrent network of many thousands of nodes, then the lookup time can be expected to be half a second or less.
+* **On what libraries does KadNode depend?**  
+    With all features, it depends on libc, libmbedtls, libminiupnpc and libnatpmp. But for common usage, only the first two are needed. 
 * **So, it's all about DNS?**  
     No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(some-string)) to IP addresses. Everybody can announce identifiers. Use verification like HTTPS or other cryptography mechanisms.
 * **Can KadNode be used as a DNS server?**  
