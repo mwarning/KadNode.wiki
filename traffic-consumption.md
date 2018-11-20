@@ -14,8 +14,7 @@ Over 30 minutes:
 * Output: 250 packets consisting of 26090 bytes
 * All: 444 packets (~52KB data)
 
-
-The number of known nodes was constant over those times.
+That is around 28 Bytes per second.
 
 #### Measurement method:
 
