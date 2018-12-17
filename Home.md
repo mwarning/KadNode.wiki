@@ -17,7 +17,7 @@ Welcome to the KadNode wiki!
 * **On what libraries does KadNode depend?**  
     With all features, it depends on libc, libmbedtls, libminiupnpc and libnatpmp. But for common usage, only the first two are needed. 
 * **So, it's all about DNS?**  
-    No, KadNode is not traditional DNS. It just maps and 20 byte identifiers (or sha1(some-string)) to IP addresses. Everybody can announce identifiers. Use verification like HTTPS or other cryptography mechanisms.
+    No, KadNode is not traditional DNS. It just maps identifiers (sha256 of some-string) to IP addresses. Everybody can announce identifiers. Use verification like TLS or other cryptography mechanisms to authenticate IP addresses.
 * **Can KadNode be used as a DNS server?**  
     KadNode is not a DNS server, it does not forward domains and its copabilities are quite simplistic.  
     It is meant to be an interface to a real DNS-Server (bind, dnsmasq etc.)
