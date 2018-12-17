@@ -19,7 +19,7 @@ Welcome to the KadNode wiki!
 * **So, it's all about DNS?**  
     No, KadNode is not traditional DNS. It just maps identifiers (sha256 of some-string) to IP addresses. Everybody can announce identifiers. Use verification like TLS or other cryptography mechanisms to authenticate IP addresses.
 * **Can KadNode be used as a DNS server?**  
-    KadNode is not a DNS server, it does not forward domains and its copabilities are quite simplistic.  
+    KadNode is not a DNS server, it has a DNS interface. But it can act as a simple DNS proxy to hook into the DNS resolver stream of the operating system if nothing else works. 
     It is meant to be an interface to a real DNS-Server (bind, dnsmasq etc.)
 * **How much traffic does KadNode generate?**  
     See this small [Benchmark](https://github.com/mwarning/KadNode/wiki/traffic-consumption).
