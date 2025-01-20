@@ -55,6 +55,8 @@ A KadNode instance that knows no other peer sends a multicast message every 5 mi
 to discovery new nodes. The message format is now compatible with the implementatons used in Taransmission and libtorrent. An informal [LPD description](http://forum.utorrent.com/topic/54306-local-peer-discovery-documentation/#entry318994) can be found on the Internet. KadNode pretends to download the Torrent that the other client is downloading in order to be accepted as peer.
 
 ### Forwarding DNS queries to KadNode on OpenWrt
+**UPD** Not actual anymore, the OpenWrt package now makes the configuration in the post install script.
+
 The DNS forwarder on OpenWrt is dnsmasq.
 To instruct dnsmasq to use KadNode to resolve all DNS request for the .p2p domain using KadNode,
 you need to add just one line in /etc/config/dhcp. It is easier to do it on the command line:
@@ -67,4 +69,4 @@ If it does not work it may mean that KadNode tries to connect to the IPv4 localh
 Change `::1` by `127.0.0.1` in this case.
 
 ### Logging
-When KadNode is started as daemon (in background), the logging output is written to `/var/log/syslog`.
+When KadNode is started as daemon (in background), the logging output is written to syslog. To read it on OpenWrt use the `logread -fe kadnode` and on other use `journalctl -u kadnode -f`
