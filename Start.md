@@ -1,3 +1,6 @@
+> [!Important]
+> See [KadNode man page](https://github.com/mwarning/KadNode/blob/master/misc/manpage.md) with more details on usage.
+
 With KadNode running in the background, you can enter a special domain name into your browser
 or any application that accepts a domain name address (like google.com) and reach another computer.
 
