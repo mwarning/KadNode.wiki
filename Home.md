@@ -35,7 +35,7 @@ using the public key as you would use a domain name. The resolved IP addresses a
 * **What about Namecoin and others?**  
     Namecoin tries to imitate traditional DNS where a domain is globally unique. KadNode merely maps identifiers to IP addresses without more thought. The authentication extension for KadNode is more of an experiment for a more specific application.
 * **Lookup is slow? What is going on?**  
-    KadNode may need a few seconds to resolve an identifier. If it takes considerably longer than 10 seconds, then your node might no properly bootstrapped. Let me now if you have reason to assume otherwise. There has been added a [branch](/mwarning/KadNode/commits/big_buckets) for speed enhancements.
+    KadNode may need a few seconds to resolve an identifier. If it takes considerably longer than 10 seconds, then your node might not be properly bootstrapped. Let me know if you have reason to assume otherwise. There has been added a [branch](/mwarning/KadNode/commits/big_buckets) for speed enhancements.
 * **Why do not use the nodes ID to find a node? They do not need to be announced in comparison to value IDs ?**  
     Value IDs might not be free to choose in the future as some BitTorrent security features propose. You can also have only one.
 * **When are peers exported?**  
